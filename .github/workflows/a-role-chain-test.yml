@@ -24,6 +24,7 @@ jobs:
             role-to-assume: arn:aws:iam::884348119369:role/second-role-to-test
             role-chaining: true
             retry-max-attempts: 6
+            use-existing-credentials: true
       - name: get caller identity (see that 2nd worked)
         run: |
           aws sts get-caller-identity
